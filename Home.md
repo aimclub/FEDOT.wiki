@@ -1,1 +1,1 @@
-Welcome to the THEODOR wiki!
+# The documentation for Fedot framework is located in [Fedot.Docs](https://itmo-nss-team.github.io/FEDOT.Docs/)
