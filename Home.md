@@ -1,1 +1,1 @@
-# The documentation for Fedot framework is located in [Fedot.Docs](https://itmo-nss-team.github.io/FEDOT.Docs/) and [read-the-docs](https://fedot.readthedocs.io/)
+# The documentation for Fedot framework is located in [read-the-docs](https://fedot.readthedocs.io/)
